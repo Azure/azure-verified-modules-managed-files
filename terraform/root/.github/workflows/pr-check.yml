@@ -30,7 +30,7 @@ jobs:
         (github.event.pull_request.base.repo.full_name == github.repository) &&
         (github.event.pull_request.head.repo.full_name == github.repository)
       )
-    uses: Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@74ab178084e5e7427862ff9e3dfeec1cb48889e1
+    uses: Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@8b71729ffa43a400484b79f351d0af0b9bc9df31
     name: run managed workflow
     with:
       authoringSource: ${{ inputs.authoringSource || 'gallery' }}
