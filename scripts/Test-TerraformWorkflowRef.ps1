@@ -89,7 +89,7 @@ $expected = '^Azure/azure-verified-modules-tools/\.github/workflows/terraform-mo
 if ($references.Count -ne 1 -or $references[0].Groups[1].Value -cnotmatch $expected) {
     throw [System.InvalidOperationException]::new('The Terraform managed workflow must use the Tools terraform-module.yml workflow pinned to a full 40-character commit SHA; mutable references are not permitted.')
 }
-$expectedReference = 'Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@9eda3ab73b06d72c6f0a9a764e9c118fba1a2585'
+$expectedReference = 'Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@74ab178084e5e7427862ff9e3dfeec1cb48889e1'
 if ($references[0].Groups[1].Value -cne $expectedReference) {
     throw [System.InvalidOperationException]::new(
         "The Terraform managed workflow must use the coordinated Tools revision '$expectedReference'.")
